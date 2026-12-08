@@ -1,0 +1,1698 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.26.0109.0333                               -->
+<workbook original-version='18.1' source-build='2025.3.2 (20253.26.0109.0333)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <repository-location id='f1_dashboard_17966426376960' path='/workbooks' revision='1.3' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='season_split_ci' inline='true' name='federated.10kf58r07bupk51a73b2m15plreo' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='season_split_ci' name='textscan.0oecau41yqo10213xa0a91dsw16i'>
+            <connection class='textscan' directory='C:/Users/kowsykha.s/OneDrive/Desktop/projects/working/f1-driver-vs-car/data' filename='season_split_ci.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0oecau41yqo10213xa0a91dsw16i' name='season_split_ci.csv' table='[season_split_ci#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AE' separator=','>
+            <column datatype='integer' name='season' ordinal='0' />
+            <column datatype='real' name='driver_share' ordinal='1' />
+            <column datatype='real' name='lo' ordinal='2' />
+            <column datatype='real' name='hi' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[season_split_ci.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;AED&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AE&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>season</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[season]</local-name>
+            <parent-name>[season_split_ci.csv]</parent-name>
+            <remote-alias>season</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[season_split_ci.csv_96179800C13648CAA049FBE6496ACCA8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>driver_share</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[driver_share]</local-name>
+            <parent-name>[season_split_ci.csv]</parent-name>
+            <remote-alias>driver_share</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[season_split_ci.csv_96179800C13648CAA049FBE6496ACCA8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>lo</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[lo]</local-name>
+            <parent-name>[season_split_ci.csv]</parent-name>
+            <remote-alias>lo</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[season_split_ci.csv_96179800C13648CAA049FBE6496ACCA8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hi</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hi]</local-name>
+            <parent-name>[season_split_ci.csv]</parent-name>
+            <remote-alias>hi</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[season_split_ci.csv_96179800C13648CAA049FBE6496ACCA8]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='season_split_ci.csv' datatype='table' name='[__tableau_internal_object_id__].[season_split_ci.csv_96179800C13648CAA049FBE6496ACCA8]' role='measure' type='quantitative' />
+      <column caption='Driver Share' datatype='real' name='[driver_share]' role='measure' type='quantitative' />
+      <column caption='Hi' datatype='real' name='[hi]' role='measure' type='quantitative' />
+      <column caption='Lo' datatype='real' name='[lo]' role='measure' type='quantitative' />
+      <column aggregation='Sum' caption='Season' datatype='integer' name='[season]' role='dimension' type='ordinal' />
+      <column-instance column='[driver_share]' derivation='Sum' name='[sum:driver_share:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[hi]' derivation='Sum' name='[sum:hi:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[lo]' derivation='Sum' name='[sum:lo:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='C:/Users/kowsykha.s/AppData/Local/Temp/TableauTemp/#TableauTemp_0dkzwbv1ex4xmq1caa7sc15whmow.hyper' default-settings='yes' schema='Extract' sslmode='' update-time='' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>season</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[season]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>season</remote-alias>
+              <ordinal>0</ordinal>
+              <family>season_split_ci.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>driver_share</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[driver_share]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>driver_share</remote-alias>
+              <ordinal>1</ordinal>
+              <family>season_split_ci.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>lo</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[lo]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>lo</remote-alias>
+              <ordinal>2</ordinal>
+              <family>season_split_ci.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>hi</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[hi]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>hi</remote-alias>
+              <ordinal>3</ordinal>
+              <family>season_split_ci.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.10kf58r07bupk51a73b2m15plreo].[sum:hi:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.10kf58r07bupk51a73b2m15plreo].[sum:lo:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.10kf58r07bupk51a73b2m15plreo].[sum:driver_share:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United Arab Emirates&quot;' />
+      </semantic-values>
+      <date-options start-of-week='saturday' />
+      <object-graph>
+        <objects>
+          <object caption='season_split_ci.csv' id='season_split_ci.csv_96179800C13648CAA049FBE6496ACCA8'>
+            <properties context=''>
+              <relation connection='textscan.0oecau41yqo10213xa0a91dsw16i' name='season_split_ci.csv' table='[season_split_ci#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AE' separator=','>
+                  <column datatype='integer' name='season' ordinal='0' />
+                  <column datatype='real' name='driver_share' ordinal='1' />
+                  <column datatype='real' name='lo' ordinal='2' />
+                  <column datatype='real' name='hi' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='driver_ranking' inline='true' name='federated.1uwz0bd151bsh81c8bqsw11q2pc7' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='driver_ranking' name='textscan.1kzlz9p0a98r5h1eqrf5b1rdjx85'>
+            <connection class='textscan' directory='C:/Users/kowsykha.s/OneDrive/Desktop/projects/working/f1-driver-vs-car/data' filename='driver_ranking.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1kzlz9p0a98r5h1eqrf5b1rdjx85' name='driver_ranking.csv' table='[driver_ranking#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AE' separator=','>
+            <column datatype='string' name='driver_id' ordinal='0' />
+            <column datatype='real' name='adj' ordinal='1' />
+            <column datatype='real' name='lo' ordinal='2' />
+            <column datatype='real' name='hi' ordinal='3' />
+            <column datatype='integer' name='races' ordinal='4' />
+            <column datatype='integer' name='seasons' ordinal='5' />
+            <column datatype='real' name='raw' ordinal='6' />
+            <column datatype='integer' name='adj_rank' ordinal='7' />
+            <column datatype='integer' name='raw_rank' ordinal='8' />
+            <column datatype='integer' name='underrated' ordinal='9' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;AED&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AE&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>driver_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[driver_id]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>driver_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>adj</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[adj]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>adj</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>lo</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[lo]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>lo</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hi</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[hi]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>hi</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>races</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[races]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>races</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>seasons</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[seasons]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>seasons</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>raw</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[raw]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>raw</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>adj_rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[adj_rank]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>adj_rank</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>raw_rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[raw_rank]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>raw_rank</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>underrated</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[underrated]</local-name>
+            <parent-name>[driver_ranking.csv]</parent-name>
+            <remote-alias>underrated</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='driver_ranking.csv' datatype='table' name='[__tableau_internal_object_id__].[driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804]' role='measure' type='quantitative' />
+      <column caption='Adj' datatype='real' name='[adj]' role='measure' type='quantitative' />
+      <column caption='Adj Rank' datatype='integer' name='[adj_rank]' role='measure' type='quantitative' />
+      <column caption='Driver Id' datatype='string' name='[driver_id]' role='dimension' type='nominal' />
+      <column caption='Hi' datatype='real' name='[hi]' role='measure' type='quantitative' />
+      <column caption='Lo' datatype='real' name='[lo]' role='measure' type='quantitative' />
+      <column caption='Races' datatype='integer' name='[races]' role='measure' type='quantitative' />
+      <column caption='Raw' datatype='real' name='[raw]' role='measure' type='quantitative' />
+      <column caption='Raw Rank' datatype='integer' name='[raw_rank]' role='measure' type='quantitative' />
+      <column caption='Seasons' datatype='integer' name='[seasons]' role='measure' type='quantitative' />
+      <column caption='Underrated' datatype='integer' name='[underrated]' role='measure' type='quantitative' />
+      <column-instance column='[adj]' derivation='Sum' name='[sum:adj:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[hi]' derivation='Sum' name='[sum:hi:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[lo]' derivation='Sum' name='[sum:lo:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='C:/Users/kowsykha.s/AppData/Local/Temp/TableauTemp/#TableauTemp_1ib6ako02fvqjq18krkk81j5yjcn.hyper' default-settings='yes' schema='Extract' sslmode='' update-time='' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>driver_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[driver_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>driver_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>30</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>adj</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[adj]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>adj</remote-alias>
+              <ordinal>1</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>lo</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[lo]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>lo</remote-alias>
+              <ordinal>2</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>29</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>hi</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[hi]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>hi</remote-alias>
+              <ordinal>3</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>races</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[races]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>races</remote-alias>
+              <ordinal>4</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>seasons</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[seasons]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>seasons</remote-alias>
+              <ordinal>5</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>raw</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[raw]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>raw</remote-alias>
+              <ordinal>6</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>29</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>adj_rank</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[adj_rank]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>adj_rank</remote-alias>
+              <ordinal>7</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>30</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>raw_rank</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[raw_rank]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>raw_rank</remote-alias>
+              <ordinal>8</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>30</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>underrated</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[underrated]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>underrated</remote-alias>
+              <ordinal>9</ordinal>
+              <family>driver_ranking.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[sum:hi:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[sum:lo:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[sum:adj:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United Arab Emirates&quot;' />
+      </semantic-values>
+      <date-options start-of-week='saturday' />
+      <object-graph>
+        <objects>
+          <object caption='driver_ranking.csv' id='driver_ranking.csv_7B664D4244064CEDB606FE68C68E2804'>
+            <properties context=''>
+              <relation connection='textscan.1kzlz9p0a98r5h1eqrf5b1rdjx85' name='driver_ranking.csv' table='[driver_ranking#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AE' separator=','>
+                  <column datatype='string' name='driver_id' ordinal='0' />
+                  <column datatype='real' name='adj' ordinal='1' />
+                  <column datatype='real' name='lo' ordinal='2' />
+                  <column datatype='real' name='hi' ordinal='3' />
+                  <column datatype='integer' name='races' ordinal='4' />
+                  <column datatype='integer' name='seasons' ordinal='5' />
+                  <column datatype='real' name='raw' ordinal='6' />
+                  <column datatype='integer' name='adj_rank' ordinal='7' />
+                  <column datatype='integer' name='raw_rank' ordinal='8' />
+                  <column datatype='integer' name='underrated' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='dashboard_rows' inline='true' name='federated.17jwjdv0ntbpnl0zshdmj1ik253e' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dashboard_rows' name='textscan.17gzk4708nngjb10ineef0fhgibf'>
+            <connection class='textscan' directory='C:/Users/kowsykha.s/OneDrive/Desktop/projects/working/f1-driver-vs-car/data' filename='dashboard_rows.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.17gzk4708nngjb10ineef0fhgibf' name='dashboard_rows.csv' table='[dashboard_rows#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_AE' separator=','>
+            <column datatype='integer' name='season' ordinal='0' />
+            <column datatype='integer' name='round' ordinal='1' />
+            <column datatype='string' name='circuit_id' ordinal='2' />
+            <column datatype='string' name='driver_id' ordinal='3' />
+            <column datatype='string' name='constructor_id' ordinal='4' />
+            <column datatype='integer' name='grid' ordinal='5' />
+            <column datatype='integer' name='quali_pos' ordinal='6' />
+            <column datatype='integer' name='finish_pos' ordinal='7' />
+            <column datatype='real' name='points' ordinal='8' />
+            <column datatype='integer' name='classified' ordinal='9' />
+            <column datatype='string' name='car' ordinal='10' />
+            <column datatype='integer' name='n' ordinal='11' />
+            <column datatype='real' name='score' ordinal='12' />
+            <column datatype='real' name='driver_effect' ordinal='13' />
+            <column datatype='real' name='car_effect' ordinal='14' />
+            <column datatype='string' name='race' ordinal='15' />
+            <column datatype='date' name='date' ordinal='16' />
+            <column datatype='string' name='driver' ordinal='17' />
+            <column datatype='string' name='constructor' ordinal='18' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;AED&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_AE&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>season</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[season]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>season</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>round</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[round]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>round</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>circuit_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[circuit_id]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>circuit_id</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>driver_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[driver_id]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>driver_id</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>constructor_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[constructor_id]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>constructor_id</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>grid</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[grid]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>grid</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>quali_pos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[quali_pos]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>quali_pos</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>finish_pos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[finish_pos]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>finish_pos</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>points</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[points]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>points</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>classified</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[classified]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>classified</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>car</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[car]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>car</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>n</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[n]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>n</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>score</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[score]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>score</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>driver_effect</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[driver_effect]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>driver_effect</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>car_effect</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[car_effect]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>car_effect</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>race</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[race]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>race</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>driver</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[driver]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>driver</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>constructor</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[constructor]</local-name>
+            <parent-name>[dashboard_rows.csv]</parent-name>
+            <remote-alias>constructor</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Driver Size' datatype='real' name='[Calculation_0613808422539264]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='ABS([driver_effect])' />
+      </column>
+      <column caption='Car Size' datatype='real' name='[Calculation_0613808422879233]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='ABS([car_effect])' />
+      </column>
+      <column caption='dashboard_rows.csv' datatype='table' name='[__tableau_internal_object_id__].[dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094]' role='measure' type='quantitative' />
+      <column caption='Car' datatype='string' name='[car]' role='dimension' type='nominal' />
+      <column caption='Car Effect' datatype='real' name='[car_effect]' role='measure' type='quantitative' />
+      <column caption='Circuit Id' datatype='string' name='[circuit_id]' role='dimension' type='nominal' />
+      <column caption='Classified' datatype='integer' name='[classified]' role='measure' type='quantitative' />
+      <column caption='Constructor' datatype='string' name='[constructor]' role='dimension' type='nominal' />
+      <column caption='Constructor Id' datatype='string' name='[constructor_id]' role='dimension' type='nominal' />
+      <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+      <column caption='Driver' datatype='string' name='[driver]' role='dimension' type='nominal' />
+      <column caption='Driver Effect' datatype='real' name='[driver_effect]' role='measure' type='quantitative' />
+      <column caption='Driver Id' datatype='string' name='[driver_id]' role='dimension' type='nominal' />
+      <column caption='Finish Pos' datatype='integer' name='[finish_pos]' role='measure' type='quantitative' />
+      <column caption='Grid' datatype='integer' name='[grid]' role='measure' type='quantitative' />
+      <column caption='N' datatype='integer' name='[n]' role='measure' type='quantitative' />
+      <column caption='Points' datatype='real' name='[points]' role='measure' type='quantitative' />
+      <column caption='Quali Pos' datatype='integer' name='[quali_pos]' role='measure' type='quantitative' />
+      <column caption='Race' datatype='string' name='[race]' role='dimension' type='nominal' />
+      <column caption='Round' datatype='integer' name='[round]' role='measure' type='quantitative' />
+      <column caption='Score' datatype='real' name='[score]' role='measure' type='quantitative' />
+      <column caption='Season' datatype='integer' name='[season]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='C:/Users/kowsykha.s/AppData/Local/Temp/TableauTemp/#TableauTemp_14mkwcy01rkkjr16pmaq30unl4ho.hyper' default-settings='yes' schema='Extract' sslmode='' update-time='' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>season</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[season]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>season</remote-alias>
+              <ordinal>0</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>round</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[round]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>round</remote-alias>
+              <ordinal>1</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>circuit_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[circuit_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>circuit_id</remote-alias>
+              <ordinal>2</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>30</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>driver_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[driver_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>driver_id</remote-alias>
+              <ordinal>3</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>36</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>constructor_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[constructor_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>constructor_id</remote-alias>
+              <ordinal>4</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>grid</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[grid]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>grid</remote-alias>
+              <ordinal>5</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>23</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>quali_pos</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[quali_pos]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>quali_pos</remote-alias>
+              <ordinal>6</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>23</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>finish_pos</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[finish_pos]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>finish_pos</remote-alias>
+              <ordinal>7</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>points</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[points]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>points</remote-alias>
+              <ordinal>8</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>classified</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[classified]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>classified</remote-alias>
+              <ordinal>9</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>car</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[car]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>car</remote-alias>
+              <ordinal>10</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>61</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>n</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[n]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>n</remote-alias>
+              <ordinal>11</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>score</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>score</remote-alias>
+              <ordinal>12</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>113</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>driver_effect</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[driver_effect]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>driver_effect</remote-alias>
+              <ordinal>13</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>34</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>car_effect</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[car_effect]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>car_effect</remote-alias>
+              <ordinal>14</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>60</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>race</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[race]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>race</remote-alias>
+              <ordinal>15</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>32</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date</remote-alias>
+              <ordinal>16</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>137</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>driver</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[driver]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>driver</remote-alias>
+              <ordinal>17</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>36</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>constructor</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[constructor]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>constructor</remote-alias>
+              <ordinal>18</ordinal>
+              <family>dashboard_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United Arab Emirates&quot;' />
+      </semantic-values>
+      <date-options start-of-week='saturday' />
+      <object-graph>
+        <objects>
+          <object caption='dashboard_rows.csv' id='dashboard_rows.csv_D502F3505CC3477CB5F5A30C4B9FC094'>
+            <properties context=''>
+              <relation connection='textscan.17gzk4708nngjb10ineef0fhgibf' name='dashboard_rows.csv' table='[dashboard_rows#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_AE' separator=','>
+                  <column datatype='integer' name='season' ordinal='0' />
+                  <column datatype='integer' name='round' ordinal='1' />
+                  <column datatype='string' name='circuit_id' ordinal='2' />
+                  <column datatype='string' name='driver_id' ordinal='3' />
+                  <column datatype='string' name='constructor_id' ordinal='4' />
+                  <column datatype='integer' name='grid' ordinal='5' />
+                  <column datatype='integer' name='quali_pos' ordinal='6' />
+                  <column datatype='integer' name='finish_pos' ordinal='7' />
+                  <column datatype='real' name='points' ordinal='8' />
+                  <column datatype='integer' name='classified' ordinal='9' />
+                  <column datatype='string' name='car' ordinal='10' />
+                  <column datatype='integer' name='n' ordinal='11' />
+                  <column datatype='real' name='score' ordinal='12' />
+                  <column datatype='real' name='driver_effect' ordinal='13' />
+                  <column datatype='real' name='car_effect' ordinal='14' />
+                  <column datatype='string' name='race' ordinal='15' />
+                  <column datatype='date' name='date' ordinal='16' />
+                  <column datatype='string' name='driver' ordinal='17' />
+                  <column datatype='string' name='constructor' ordinal='18' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='by circuit'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Average car vs driver effect, by circuit</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='dashboard_rows' name='federated.17jwjdv0ntbpnl0zshdmj1ik253e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17jwjdv0ntbpnl0zshdmj1ik253e'>
+            <column caption='Driver Size' datatype='real' name='[Calculation_0613808422539264]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ABS([driver_effect])' />
+            </column>
+            <column caption='Car Size' datatype='real' name='[Calculation_0613808422879233]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='ABS([car_effect])' />
+            </column>
+            <column-instance column='[Calculation_0613808422539264]' derivation='Avg' name='[avg:Calculation_0613808422539264:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0613808422879233]' derivation='Avg' name='[avg:Calculation_0613808422879233:qk]' pivot='key' type='quantitative' />
+            <column caption='Car Effect' datatype='real' name='[car_effect]' role='measure' type='quantitative' />
+            <column caption='Circuit Id' datatype='string' name='[circuit_id]' role='dimension' type='nominal' />
+            <column caption='Driver Effect' datatype='real' name='[driver_effect]' role='measure' type='quantitative' />
+            <column-instance column='[circuit_id]' derivation='None' name='[none:circuit_id:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.17jwjdv0ntbpnl0zshdmj1ik253e].[none:circuit_id:nk]' direction='DESC' using='[federated.17jwjdv0ntbpnl0zshdmj1ik253e].[avg:Calculation_0613808422879233:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.17jwjdv0ntbpnl0zshdmj1ik253e].[avg:Calculation_0613808422879233:qk]' field-type='quantitative' max='0.14999999999999999' min='0.0' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.17jwjdv0ntbpnl0zshdmj1ik253e].[avg:Calculation_0613808422539264:qk]' field-type='quantitative' max='0.14999999999999999' min='0.0' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.17jwjdv0ntbpnl0zshdmj1ik253e].[avg:Calculation_0613808422879233:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.17jwjdv0ntbpnl0zshdmj1ik253e].[avg:Calculation_0613808422539264:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.17jwjdv0ntbpnl0zshdmj1ik253e].[none:circuit_id:nk]</rows>
+        <cols>([federated.17jwjdv0ntbpnl0zshdmj1ik253e].[avg:Calculation_0613808422879233:qk] + [federated.17jwjdv0ntbpnl0zshdmj1ik253e].[avg:Calculation_0613808422539264:qk])</cols>
+      </table>
+      <simple-id uuid='{2DE003CC-408E-4E99-9024-399C948D0E25}' />
+    </worksheet>
+    <worksheet name='driver ranking'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Driver skill after removing the car, with 95% range</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='driver_ranking' name='federated.1uwz0bd151bsh81c8bqsw11q2pc7' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1uwz0bd151bsh81c8bqsw11q2pc7'>
+            <column caption='Adj' datatype='real' name='[adj]' role='measure' type='quantitative' />
+            <column caption='Driver Id' datatype='string' name='[driver_id]' role='dimension' type='nominal' />
+            <column caption='Hi' datatype='real' name='[hi]' role='measure' type='quantitative' />
+            <column caption='Lo' datatype='real' name='[lo]' role='measure' type='quantitative' />
+            <column-instance column='[driver_id]' derivation='None' name='[none:driver_id:nk]' pivot='key' type='nominal' />
+            <column-instance column='[adj]' derivation='Sum' name='[sum:adj:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[hi]' derivation='Sum' name='[sum:hi:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[lo]' derivation='Sum' name='[sum:lo:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[sum:adj:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[sum:hi:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[sum:lo:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[none:driver_id:nk]' direction='DESC' using='[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[sum:adj:qk]' />
+          <slices>
+            <column>[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[Multiple Values]' scope='cols' value='Skill after removing the car' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#000000' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[none:driver_id:nk]</rows>
+        <cols>[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[Multiple Values]</cols>
+      </table>
+      <simple-id uuid='{FD2B5AD0-D87F-40F2-A70B-EAA8A82D87FE}' />
+    </worksheet>
+    <worksheet name='season sheet'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Driver share per season, with 95% range.</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='season_split_ci' name='federated.10kf58r07bupk51a73b2m15plreo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.10kf58r07bupk51a73b2m15plreo'>
+            <column caption='Driver Share' datatype='real' name='[driver_share]' role='measure' type='quantitative' />
+            <column caption='Hi' datatype='real' name='[hi]' role='measure' type='quantitative' />
+            <column caption='Lo' datatype='real' name='[lo]' role='measure' type='quantitative' />
+            <column-instance column='[season]' derivation='None' name='[none:season:ok]' pivot='key' type='ordinal' />
+            <column aggregation='Sum' caption='Season' datatype='integer' name='[season]' role='dimension' type='ordinal' />
+            <column-instance column='[driver_share]' derivation='Sum' name='[sum:driver_share:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[hi]' derivation='Sum' name='[sum:hi:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[lo]' derivation='Sum' name='[sum:lo:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.10kf58r07bupk51a73b2m15plreo].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.10kf58r07bupk51a73b2m15plreo].[sum:driver_share:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.10kf58r07bupk51a73b2m15plreo].[sum:hi:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.10kf58r07bupk51a73b2m15plreo].[sum:lo:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.10kf58r07bupk51a73b2m15plreo].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.10kf58r07bupk51a73b2m15plreo].[Multiple Values]' scope='rows' value='Driver share of explained spread.' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.10kf58r07bupk51a73b2m15plreo].[none:season:ok]' value='true' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.10kf58r07bupk51a73b2m15plreo].[Multiple Values]' palette='blue_10_0' type='interpolated' />
+            <encoding attr='color' field='[federated.10kf58r07bupk51a73b2m15plreo].[sum:driver_share:qk]' palette='orange_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.10kf58r07bupk51a73b2m15plreo].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='0.33983424305915833' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#000000' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.10kf58r07bupk51a73b2m15plreo].[Multiple Values]</rows>
+        <cols>[federated.10kf58r07bupk51a73b2m15plreo].[none:season:ok]</cols>
+      </table>
+      <simple-id uuid='{F79F06A7-C707-4B1D-B59C-1AB6306BC2FE}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Car matters more than driver every season...'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>Car matters more than driver every season. Most underrated, adjusted for car: Alex Albon (best supported, not proven)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size maxheight='1500' maxwidth='1300' minheight='1500' minwidth='1300' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='92533' id='15' param='vert' type-v2='layout-flow' w='98770' x='615' y='533'>
+            <zone h='6666' id='16' type-v2='title' w='98770' x='615' y='533'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='85867' id='7' param='horz' type-v2='layout-flow' w='98770' x='615' y='7199'>
+              <zone h='85867' id='5' type-v2='layout-basic' w='88924' x='615' y='7199'>
+                <zone h='32468' id='3' name='season sheet' w='88924' x='615' y='7199'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='53399' id='11' name='by circuit' w='44463' x='45076' y='39667'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='53399' id='12' name='driver ranking' w='44461' x='615' y='39667'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone fixed-size='128' h='85867' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='9846' x='89539' y='7199'>
+                <zone h='7266' id='13' name='driver ranking' pane-specification-id='0' param='[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[:Measure Names]' type-v2='color' w='9846' x='89539' y='7199'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='6401' id='17' type-v2='text' w='98770' x='615' y='93066'>
+            <formatted-text>
+              <run fontcolor='#000000' fontname='Benton Sans Book'>Ranges are wide: 5 seasons, about 20 drivers each. Teammate swaps and small samples add noise. Circuit view is descriptive only.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run fontcolor='#000000' fontname='Benton Sans Book'>Car matters more than driver every season. Most underrated, adjusted for car: Alex Albon (likely, not proven)</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1100' minheight='1100' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='21' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98934' id='20' param='vert' type-v2='layout-flow' w='98770' x='615' y='533'>
+                <zone h='6666' id='16' type-v2='title' w='98770' x='615' y='533'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='32468' id='3' is-fixed='true' name='season sheet' w='88924' x='615' y='7199'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='53399' id='12' is-fixed='true' name='driver ranking' w='44461' x='615' y='39667'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7266' id='13' name='driver ranking' pane-specification-id='0' param='[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[:Measure Names]' type-v2='color' w='9846' x='89539' y='7199'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='53399' id='11' is-fixed='true' name='by circuit' w='44463' x='45076' y='39667'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='6401' id='17' type-v2='text' w='98770' x='615' y='93066'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Benton Sans Book'>Ranges are wide: 5 seasons, about 20 drivers each. Teammate swaps and small samples add noise. Circuit view is descriptive only.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{135C5733-2BF0-41C1-890E-0AD44012CDD3}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='106'>
+    <window class='worksheet' name='season sheet'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.10kf58r07bupk51a73b2m15plreo].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{B5663D31-780A-40A3-AFF6-B7004A96E9D6}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Car matters more than driver every season...'>
+      <viewpoints>
+        <viewpoint name='by circuit'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='driver ranking'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='season sheet'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='16' />
+      <simple-id uuid='{EF6270A4-75DD-4E37-B4A5-0C51674D1E9D}' />
+    </window>
+    <window class='worksheet' name='driver ranking'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1uwz0bd151bsh81c8bqsw11q2pc7].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{E015EBBD-FBD4-444A-8362-42F757094B93}' />
+    </window>
+    <window class='worksheet' name='by circuit'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{53122621-0456-41DC-A2C1-39616A7B8AD2}' />
+    </window>
+  </windows>
+</workbook>

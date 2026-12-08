@@ -1,0 +1,7 @@
+.Ruserdata
+f1.db
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
