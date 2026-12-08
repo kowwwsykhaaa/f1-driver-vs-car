@@ -13,7 +13,7 @@
 
 **Live dashboard:** [Tableau Public](https://public.tableau.com/app/profile/kowsykha.s/viz/f1_dashboard_17966426376960/Carmattersmorethandrivereveryseason___?publish=yes)
 
-**Repo:** [ADD GITHUB LINK HERE]
+**Repo:** https://github.com/kowwwsykhaaa/f1-driver-vs-car
 
 ![Power BI: constructor trends](dashboards/powerbi_constructor_trend.png)
 ![Power BI: race weekend](dashboards/powerbi_race_weekend.png)
